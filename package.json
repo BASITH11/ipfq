@@ -1,0 +1,49 @@
+{
+  "name": "ipfq-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IPFQ website with admin panel (Next.js + MySQL/MariaDB)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "db:migrate": "drizzle-kit migrate",
+    "db:generate": "drizzle-kit generate",
+    "extract": "tsx scripts/extract.ts",
+    "seed": "tsx scripts/seed.ts",
+    "admin:create": "tsx scripts/admin-user.ts create",
+    "admin:reset-password": "tsx scripts/admin-user.ts reset",
+    "verify": "tsx scripts/verify.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "drizzle-orm": "^0.45.4",
+    "lucide-react": "^1.89.0",
+    "mysql2": "^3.26.3",
+    "next": "^16.5.1",
+    "nodemailer": "^10.6.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11",
+    "puppeteer-core": "^26.0.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

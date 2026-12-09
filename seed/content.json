@@ -1,0 +1,1215 @@
+{
+  "settings": {
+    "site": {
+      "name": "ipfqatar",
+      "logo": "img:logo-1-3x.png",
+      "logoAlt": "img:logo2x.png",
+      "logoMenu": "img:logo.svg",
+      "preloader": "img:preloader.png",
+      "favicon": "img:cropped-cropped-preloader-192x192.png",
+      "email": "info@ipfq.qa",
+      "emailLink": "mailto:info@ipfq.qa",
+      "searchPlaceholder": "Search..."
+    },
+    "menu": [
+      {
+        "label": "Home",
+        "link": "/",
+        "highlight": false
+      },
+      {
+        "label": "About",
+        "link": "/about/",
+        "highlight": false
+      },
+      {
+        "label": "Organization",
+        "link": "/organization/",
+        "highlight": false
+      },
+      {
+        "label": "Events",
+        "link": "/events-2/",
+        "highlight": false
+      },
+      {
+        "label": "Gallery",
+        "link": "/gallery/",
+        "highlight": false
+      },
+      {
+        "label": "Contact",
+        "link": "/contact-agency/",
+        "highlight": true
+      }
+    ],
+    "social": {
+      "followLabel": "Follow Us",
+      "menuFollowLabel": "Follow",
+      "links": [
+        {
+          "platform": "twitter",
+          "url": "https://twitter.com/"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://linkedin.com/"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://facebook.com/"
+        },
+        {
+          "platform": "instagram",
+          "url": "#"
+        },
+        {
+          "platform": "youtube",
+          "url": "#"
+        }
+      ],
+      "_review": [
+        "links.0.url",
+        "links.1.url",
+        "links.2.url",
+        "links.3.url",
+        "links.4.url"
+      ]
+    },
+    "footer": {
+      "aboutText": "The home and elements needed to create beautiful products.",
+      "columns": [
+        {
+          "title": "Quick Links",
+          "links": [
+            {
+              "label": "Home",
+              "link": "/"
+            },
+            {
+              "label": "About",
+              "link": "/about/"
+            },
+            {
+              "label": "Organization",
+              "link": "/organization/"
+            },
+            {
+              "label": "Contact",
+              "link": "/contact-agency/"
+            },
+            {
+              "label": "Gallery",
+              "link": "/gallery/"
+            }
+          ]
+        },
+        {
+          "title": "Resources",
+          "links": [
+            {
+              "label": "Job Post",
+              "link": "#"
+            },
+            {
+              "label": "Job Details",
+              "link": "#"
+            },
+            {
+              "label": "Help",
+              "link": "#"
+            },
+            {
+              "label": "Privacy & Policy",
+              "link": ""
+            },
+            {
+              "label": "Events",
+              "link": "/events-2/"
+            }
+          ]
+        },
+        {
+          "title": "Support",
+          "links": [
+            {
+              "label": "Contact",
+              "link": "/contact-agency/"
+            }
+          ]
+        }
+      ],
+      "talkTitle": "Talk To Us",
+      "talkText": "Find a location nearest you. See",
+      "talkLinkText": "Our Stores",
+      "talkLink": "#",
+      "phone": "+624 423 26 72",
+      "phoneLink": "tel:624-423-26-72",
+      "email": "support@harry.com",
+      "emailLink": "mailto:support@harry.com",
+      "copyright": "Copyright © 2023 IPFQ All Rights Reserved",
+      "_review": [
+        "aboutText",
+        "talkText",
+        "talkLink",
+        "phone",
+        "phoneLink",
+        "email",
+        "emailLink",
+        "columns.1.links.0.link",
+        "columns.1.links.1.link",
+        "columns.1.links.2.link",
+        "columns.1.links.3.link"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "ipfqatar",
+      "template": "home",
+      "sections": [
+        {
+          "type": "heroSlider",
+          "label": "Hero slider",
+          "visible": true,
+          "data": {
+            "slides": [
+              {
+                "image": "img:slider-02.jpg",
+                "title": ""
+              },
+              {
+                "image": "img:slider-01.jpg",
+                "title": ""
+              },
+              {
+                "image": "img:slider-04.jpg",
+                "title": ""
+              },
+              {
+                "image": "img:slider-05.jpg",
+                "title": ""
+              },
+              {
+                "image": "img:slider-03.jpg",
+                "title": ""
+              }
+            ],
+            "showSocial": true
+          }
+        },
+        {
+          "type": "intro",
+          "label": "Intro",
+          "visible": true,
+          "data": {
+            "eyebrow": "IPFQ IS A",
+            "heading": "Leading non-profit organization of Indian physiotherapy professionals in Qatar, which is",
+            "buttons": [
+              {
+                "text": "More About us",
+                "link": "/about/",
+                "style": "primary"
+              },
+              {
+                "text": "Contact",
+                "link": "/contact-agency/",
+                "style": "secondary"
+              }
+            ]
+          }
+        },
+        {
+          "type": "textBand",
+          "label": "Text band",
+          "visible": true,
+          "data": {
+            "text": "Promote collaboration among its members for efficient knowledge sharing and skill building"
+          }
+        },
+        {
+          "type": "affiliations",
+          "label": "Affiliations",
+          "visible": true,
+          "data": {
+            "cards": [
+              {
+                "image": "img:img-04.png",
+                "label": "Affiliated to",
+                "title": "Indian Business and\nProfessional Council",
+                "buttonText": "Click here",
+                "buttonLink": "#"
+              },
+              {
+                "image": "img:img-05.png",
+                "label": "Affiliated to",
+                "title": "Indian Business and\nProfessional Council",
+                "buttonText": "Click here",
+                "buttonLink": "#"
+              }
+            ],
+            "_review": [
+              "cards.0.buttonLink",
+              "cards.1.buttonLink"
+            ]
+          }
+        },
+        {
+          "type": "imageText",
+          "label": "Who we Are",
+          "visible": true,
+          "data": {
+            "image": "img:img-06.jpg",
+            "imagePosition": "left",
+            "eyebrow": "Who we Are",
+            "title": "To inspire excellence in physiotherapy",
+            "text": "IPFQ is committed to professional excellence by offering an ideal platform for enhancing the clinical reasoning and therapeutic skills among Physiotherapy fraternity in Qatar thereby keeping up their practice in par with international standards. We also collaborate with eminent non-profit organizations and health authorities in Qatar to conduct various activities to promote the health and well-being of Qatar’s community.",
+            "buttonText": "More About us",
+            "buttonLink": "/about/",
+            "buttonStyle": "solid"
+          }
+        },
+        {
+          "type": "featureCards",
+          "label": "Why join IPFQ",
+          "visible": true,
+          "data": {
+            "eyebrow": "Why join IPFQ",
+            "title": "Alone we can do so little, together we can do so much",
+            "quote": "- “Helen Keller”",
+            "cards": [
+              {
+                "icon": "img:why-join-icon-1.svg",
+                "title": "Exclusive Access",
+                "text": "Membership with IPFQ provides exclusive access to the Indian physiotherapy community in Qatar",
+                "linkText": "Learn More",
+                "link": ""
+              },
+              {
+                "icon": "img:why-join-icon-2.svg",
+                "title": "Advance Skills",
+                "text": "Membership offers ways to expand your knowledge and advance skills through our scientific programs",
+                "linkText": "Learn More",
+                "link": ""
+              },
+              {
+                "icon": "img:why-join-icon-3.svg",
+                "title": "discounts for webinars",
+                "text": "Significant member discounts for webinars, workshops, symposium and conferences",
+                "linkText": "Learn More",
+                "link": ""
+              },
+              {
+                "icon": "img:why-join-icon-4.svg",
+                "title": "Showcase the Skills",
+                "text": "IPFQ is also a trending platform to showcase the skills of physiotherapists",
+                "linkText": "Learn More",
+                "link": ""
+              },
+              {
+                "icon": "img:why-join-icon-5.svg",
+                "title": "Serve the Community",
+                "text": "An opportunity to serve the community through various health related outreach programs",
+                "linkText": "Learn More",
+                "link": ""
+              },
+              {
+                "icon": "img:why-join-icon-6.svg",
+                "title": "Chance to Bond",
+                "text": "The forum offers a chance at bonding among the physiotherapists and their families through social events",
+                "linkText": "Learn More",
+                "link": "#"
+              }
+            ],
+            "_review": [
+              "cards.0.link",
+              "cards.1.link",
+              "cards.2.link",
+              "cards.3.link",
+              "cards.4.link",
+              "cards.5.link"
+            ]
+          }
+        },
+        {
+          "type": "imageText",
+          "label": "About IPFQ",
+          "visible": true,
+          "data": {
+            "image": "img:about-img-02.png",
+            "imagePosition": "right",
+            "eyebrow": "About IPFQ",
+            "title": "Maintain and Restore People’s Functional Ability",
+            "text": "World physiotherapy(R) describes physiotherapy as “A healthcare profession that provides services to develop, maintain and restore people’s maximum movement and functional ability”. Physiotherapists are movement specialists who work towards health and wellbeing of people from all walks of life through promotion, prevention, treatment/intervention and rehabilitation.\n\nIndian Physiotherapy Forum Qatar is a dynamic healthcare professional organization of physiotherapists from India, living and working in Qatar.",
+            "buttonText": "Learn More",
+            "buttonLink": "",
+            "buttonStyle": "outline",
+            "_review": [
+              "buttonLink"
+            ]
+          }
+        },
+        {
+          "type": "imageBanner",
+          "label": "Sponsor banner",
+          "visible": false,
+          "data": {
+            "image": "img:ads.png",
+            "link": ""
+          }
+        },
+        {
+          "type": "newsList",
+          "label": "News and Articles",
+          "visible": false,
+          "data": {
+            "eyebrow": "Resources",
+            "title": "News and Articles",
+            "text": "Welcome to the Physiotherapy News and browse the most recent articles",
+            "buttonText": "View More News",
+            "buttonLink": "",
+            "count": 3
+          }
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "template": "standard",
+      "sections": [
+        {
+          "type": "pageHeader",
+          "label": "Page header",
+          "visible": true,
+          "data": {
+            "backgroundImage": "img:about-02.jpg",
+            "eyebrow": "About Us",
+            "title": "Inspire excellence in physiotherapy",
+            "focus": "center"
+          }
+        },
+        {
+          "type": "richText",
+          "label": "Introduction",
+          "visible": true,
+          "data": {
+            "title": "",
+            "text": "World physiotherapy(R) describes physiotherapy as “A healthcare profession that provides services to develop, maintain and restore people’s maximum movement and functional ability”. Physiotherapists are movement specialists who work towards health and wellbeing of people from all walks of life through promotion, prevention, treatment/intervention and rehabilitation.\n\nIndian Physiotherapy Forum Qatar is a dynamic healthcare professional organization of physiotherapists from India, living and working in Qatar. They have come together with the intention of supporting each other professionally and collectively work for the advancement of the profession and positively impact the welfare of the community in Qatar.\n\nIPFQ is an associate organization of Indian Business and Professional Council under the aegis of Embassy of India Qatar"
+          }
+        },
+        {
+          "type": "visionMission",
+          "label": "Vision & Mission",
+          "visible": true,
+          "data": {
+            "vision": {
+              "icon": "img:vision-.png",
+              "title": "Our Vison",
+              "image": "img:community.jpg",
+              "text": "To inspire excellence in physiotherapy profession\nand promote community health"
+            },
+            "mission": {
+              "icon": "img:misiison-1.png",
+              "title": "Our Mission",
+              "image": "img:abt03.jpg",
+              "lines": [
+                "Influence the professional growth of physiotherapists in Qatar",
+                "Promote collaboration among its members for efficient knowledge sharing and skill building",
+                "Facilitate high standards of physiotherapy practice and education underpinned by scientific evidence",
+                "Qatar’s community will benefit from proactive service through meaningful and cooperative partnerships"
+              ]
+            }
+          }
+        },
+        {
+          "type": "imageText",
+          "label": "Journey of IPFQ",
+          "visible": true,
+          "data": {
+            "image": "img:about-05.jpg",
+            "imagePosition": "right",
+            "eyebrow": "",
+            "title": "Journey of IPFQ",
+            "text": "A few years ago, a group of visionary physiotherapists from India working in Qatar were planning to form an organization to represent them professionally. This dream became a reality in 2011 when 65 physiotherapists unanimously selected the first team of office bearers of the forum.\n\nThe founding members worked hard to get a foothold among other sister concerns and bring forward the role of physiotherapists in the health sector. A lot of effort by many of them gave us the legal viability to be established as a forum and the By-Law was drafted. These, along with a formal request were submitted to the president of Indian Cultural Center(ICC) in February 2013. While waiting to be recognized by the Embassy of India and affiliation with ICC, the forum was active by joining hands with other organizations and health authorities to participate in various health camps.\n\nIn May 2013, the first group of office bearers completed their tenure and a new panel was selected to represent the forum. They dutifully took forward the good work that was started towards affiliation with ICC. The hard work paid off and with the support of His Excellency the Ambassador of India to Qatar, on June 17th 2013, we received affiliation with Indian Cultural Center under the aegis of Embassy of India.",
+            "buttonText": "",
+            "buttonLink": ""
+          }
+        },
+        {
+          "type": "richText",
+          "label": "Journey (continued)",
+          "visible": true,
+          "data": {
+            "title": "",
+            "text": "With this newfound recognition, the members of IPFQ got a boost to their morale to carry forward the goodwill and social responsibilities. IPFQ was inaugurated on 1st November 2013 at the Copthorne Hotel, Doha. The inaugural event was graced by dignitaries from Indian Embassy in Qatar, Heads of Physiotherapy from Government and Private hospitals in Qatar and well-wishers from various healthcare organizations.\n\nFrom its conceptualization, IPFQ has been active in promoting physiotherapy among the public in Qatar through participation in medical camps, awareness activities, and joining hands with other organizations in community outreach initiatives.\nIn August 2018, IPFQ became an associated organization of Indian Business and Professional Council (IBPC) as per the directives of Indian Embassy thereby cementing its presence among the professional organizations in Qatar. As a new associate organization, IPFQ adopted a new constitution as per the guidelines of IBPC."
+          }
+        },
+        {
+          "type": "imageText",
+          "label": "Our growth",
+          "visible": true,
+          "data": {
+            "image": "img:abt03.jpg",
+            "imagePosition": "left",
+            "eyebrow": "",
+            "title": "",
+            "text": "IPFQ has strived to fulfill its vision of uplifting the physiotherapy practice in Qatar through various professional activities. Through the years IPFQ has brought to Qatar, renowned international faculties to enrich the skill set of physiotherapists. IPFQ has also provided a platform to its members to showcase their professional advancements in professional gatherings organized by the forum..\n\nOver the past many years IPFQ has gained credibility and trust in the community through its hard work and dedication. IPFQ become an indispensable part of most of the community outreach programs organized by the health authorities and various non-profit organizations in Qatar. These selfless services has made IPFQ a valued associate member of Indian Embassy in Qatar.",
+            "buttonText": "",
+            "buttonLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "slug": "organization",
+      "title": "Organization",
+      "template": "standard",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "Organization",
+            "backgroundImage": ""
+          }
+        },
+        {
+          "type": "richText",
+          "label": "Introduction",
+          "visible": true,
+          "data": {
+            "title": "",
+            "text": "IPFQ is a professional organization working as an associate member of IBPC under the Aegis of Embassy of India – Qatar. We work under the guidance of the constitution proposed by IBPC and agreed upon by both the organizations.\n\nIPFQ conducts elections once every 2 years, to appoint new office bearers who work within the guidelines set in the constitution to run the affairs of IPFQ.\n\nThe last election was conducted in April 2019 to elect the managing committee members for the new term from among the Council of IPFQ"
+          }
+        },
+        {
+          "type": "teamGroup",
+          "label": "President of IPFQ",
+          "visible": true,
+          "data": {
+            "title": "President of IPFQ",
+            "members": [
+              {
+                "photo": "img:avatar.png",
+                "name": "Shameem Ali",
+                "role": "President of IPFQ",
+                "link": "",
+                "email": ""
+              }
+            ],
+            "_review": [
+              "members.0.link",
+              "members.0.email"
+            ]
+          }
+        },
+        {
+          "type": "teamGroup",
+          "label": "Office bearers of IPFQ",
+          "visible": true,
+          "data": {
+            "title": "Office bearers of IPFQ",
+            "members": [
+              {
+                "photo": "img:avatar.png",
+                "name": "Mohammed Shaafi",
+                "role": "Vice president",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Binoy Das",
+                "role": "General Secretary",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Arun Christopher",
+                "role": "Joint Secretary",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Jyothi Kurian",
+                "role": "Treasurer",
+                "link": "",
+                "email": ""
+              }
+            ],
+            "_review": [
+              "members.0.link",
+              "members.0.email",
+              "members.1.link",
+              "members.1.email",
+              "members.2.link",
+              "members.2.email",
+              "members.3.link",
+              "members.3.email"
+            ]
+          }
+        },
+        {
+          "type": "teamGroup",
+          "label": "Managing committee",
+          "visible": true,
+          "data": {
+            "title": "Managing committee",
+            "members": [
+              {
+                "photo": "img:avatar.png",
+                "name": "Shanavas",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Mohammed Haneef",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Praveen",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Subi Mathew",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Nizamuddin",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Jinu",
+                "role": "",
+                "link": "",
+                "email": ""
+              }
+            ],
+            "_review": [
+              "members.0.link",
+              "members.0.email",
+              "members.1.link",
+              "members.1.email",
+              "members.2.link",
+              "members.2.email",
+              "members.3.link",
+              "members.3.email",
+              "members.4.link",
+              "members.4.email",
+              "members.5.link",
+              "members.5.email"
+            ]
+          }
+        },
+        {
+          "type": "teamGroup",
+          "label": "Advisory Council",
+          "visible": true,
+          "data": {
+            "title": "Advisory Council",
+            "members": [
+              {
+                "photo": "img:avatar.png",
+                "name": "Mohammed Yasir",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Shefi V",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Sheena Maria John",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Prasobh Jacob",
+                "role": "",
+                "link": "",
+                "email": ""
+              },
+              {
+                "photo": "img:avatar.png",
+                "name": "Shahir M.T",
+                "role": "",
+                "link": "",
+                "email": ""
+              }
+            ],
+            "_review": [
+              "members.0.link",
+              "members.0.email",
+              "members.1.link",
+              "members.1.email",
+              "members.2.link",
+              "members.2.email",
+              "members.3.link",
+              "members.3.email",
+              "members.4.link",
+              "members.4.email"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "events-2",
+      "title": "Events",
+      "template": "standard",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "Events",
+            "backgroundImage": "img:events1.jpg"
+          }
+        },
+        {
+          "type": "photoGrid",
+          "label": "Photos",
+          "visible": true,
+          "data": {
+            "title": "Events",
+            "photos": [
+              {
+                "image": "img:events1.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve2.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve3.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve4.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve5.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve6.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:eve7.jpg",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gallery",
+      "title": "Gallery",
+      "template": "standard",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "Gallery",
+            "backgroundImage": "img:cpe5.jpg"
+          }
+        },
+        {
+          "type": "albumGrid",
+          "label": "Albums",
+          "visible": true,
+          "data": {
+            "title": "Gallery",
+            "albums": [
+              {
+                "album": "portfolio/cpe-programs",
+                "cover": "img:cpe5.jpg",
+                "title": "CPE-Programs",
+                "label": "Gallery",
+                "buttonText": "Show Gallery"
+              },
+              {
+                "album": "portfolio/social-events",
+                "cover": "img:Meeting-indian-ambassador-2016.jpg",
+                "title": "Social Events",
+                "label": "Gallery",
+                "buttonText": "Show Gallery"
+              },
+              {
+                "album": "portfolio/wpd-2017",
+                "cover": "img:13-scaled.jpg",
+                "title": "WPD 2017",
+                "label": "Gallery",
+                "buttonText": "Show Gallery"
+              },
+              {
+                "album": "portfolio/wpd-2018",
+                "cover": "img:IMG-20180929-WA0000.jpg",
+                "title": "WPD 2018",
+                "label": "Gallery",
+                "buttonText": "Show Project"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "portfolio/cpe-programs",
+      "title": "CPE-Programs",
+      "template": "album",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "CPE-Programs",
+            "backgroundImage": "img:cpe5.jpg"
+          }
+        },
+        {
+          "type": "photoGrid",
+          "label": "Photos",
+          "visible": true,
+          "data": {
+            "title": "CPE-Programs",
+            "photos": [
+              {
+                "image": "img:cpe2.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe2.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe3.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe4.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe5.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe6.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:cpe7.jpg",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "portfolio/social-events",
+      "title": "Social Events",
+      "template": "album",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "Social Events",
+            "backgroundImage": "img:Meeting-indian-ambassador-2016.jpg"
+          }
+        },
+        {
+          "type": "photoGrid",
+          "label": "Photos",
+          "visible": true,
+          "data": {
+            "title": "Social Events",
+            "photos": [
+              {
+                "image": "img:DSC01492.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:family-day-2.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:family-day-3.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:family-day-4.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:Family-day-2018.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:GB-elections.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:Iftar-2017-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:Meeting-indian-ambassador-2016.jpg",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "portfolio/wpd-2017",
+      "title": "WPD 2017",
+      "template": "album",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "WPD 2017",
+            "backgroundImage": "img:13-scaled.jpg"
+          }
+        },
+        {
+          "type": "photoGrid",
+          "label": "Photos",
+          "visible": true,
+          "data": {
+            "title": "WPD 2017",
+            "photos": [
+              {
+                "image": "img:15-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:13-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:14-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:16-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:1-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:2-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:3-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:4.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:5.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:6.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:7-scaled.jpg",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "portfolio/wpd-2018",
+      "title": "WPD 2018",
+      "template": "album",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "WPD 2018",
+            "backgroundImage": "img:IMG-20180929-WA0000.jpg"
+          }
+        },
+        {
+          "type": "photoGrid",
+          "label": "Photos",
+          "visible": true,
+          "data": {
+            "title": "WPD 2018",
+            "photos": [
+              {
+                "image": "img:B64R8403-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:B64R8407-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:B64R8427-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:B64R8486-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:B64R9189-scaled.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:IMG-20180927-WA0018.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:IMG-20180928-WA0052.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:IMG-20180929-WA0000.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:IMG-20180929-WA0030.jpg",
+                "caption": ""
+              },
+              {
+                "image": "img:IMG-20180929-WA0056.jpg",
+                "caption": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "contact-agency",
+      "title": "Contact Agency",
+      "template": "standard",
+      "sections": [
+        {
+          "type": "pageBanner",
+          "label": "Page banner",
+          "visible": true,
+          "data": {
+            "title": "Contact Agency",
+            "backgroundImage": ""
+          }
+        },
+        {
+          "type": "pageHeader",
+          "label": "Contact header",
+          "visible": true,
+          "data": {
+            "backgroundImage": "img:contact-bg.png",
+            "eyebrow": "CONTACT US",
+            "title": "Get in touch with us for more information"
+          }
+        },
+        {
+          "type": "contactInfo",
+          "label": "Contact details",
+          "visible": true,
+          "data": {
+            "mapButtonText": "Open in Google Maps",
+            "boxes": [
+              {
+                "icon": "mail",
+                "title": "Contact",
+                "text": "",
+                "items": [
+                  {
+                    "text": "location@website.com",
+                    "link": "mailto:location@website.com"
+                  },
+                  {
+                    "text": "+(602) 762 472 96",
+                    "link": "tel:602-762-472-96"
+                  }
+                ],
+                "showSocial": false,
+                "showMap": false,
+                "mapLocation": ""
+              },
+              {
+                "icon": "map-pin",
+                "title": "Location",
+                "text": "",
+                "items": [
+                  {
+                    "text": "88 New South Head Rd, Triple, New York",
+                    "link": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723"
+                  }
+                ],
+                "showSocial": false,
+                "showMap": true,
+                "mapLocation": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723"
+              },
+              {
+                "icon": "share",
+                "title": "Social Media",
+                "text": "Follow on social media",
+                "items": [],
+                "showSocial": true,
+                "showMap": false,
+                "mapLocation": ""
+              }
+            ],
+            "_review": [
+              "boxes.0.items.0.text",
+              "boxes.0.items.0.link",
+              "boxes.0.items.1.text",
+              "boxes.0.items.1.link",
+              "boxes.1.items.0.text",
+              "boxes.1.items.0.link",
+              "boxes.1.mapLocation"
+            ]
+          }
+        },
+        {
+          "type": "contactForm",
+          "label": "Contact form",
+          "visible": true,
+          "data": {
+            "title": "Send a message",
+            "namePlaceholder": "Enter your name",
+            "emailPlaceholder": "Enter your email",
+            "phonePlaceholder": "Mobile no",
+            "companyPlaceholder": "Company",
+            "messagePlaceholder": "Your message",
+            "consentText": "I am bound by the terms of the Service I accept Privacy Policy.",
+            "buttonText": "Send Message",
+            "callLabel": "Call for Consultation",
+            "callPhone": "+2236 384 870",
+            "callLink": "tel:2236-384-870",
+            "_review": [
+              "callPhone",
+              "callLink"
+            ]
+          }
+        },
+        {
+          "type": "locations",
+          "label": "Locations",
+          "visible": false,
+          "data": {
+            "eyebrow": "LOCATIONS",
+            "title": "Come and visit our offices around the world",
+            "mapButtonText": "Open in Google Maps",
+            "offices": [
+              {
+                "name": "Australia Office",
+                "email": "contact.location@website.com",
+                "emailLink": "mailto:contact.location@website.com",
+                "phone": "686-324-6838",
+                "phoneLink": "tel:686-324-6838",
+                "mapLinkText": "view location",
+                "mapLink": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723",
+                "showMap": true,
+                "mapLocation": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723"
+              },
+              {
+                "name": "San Francisco Office",
+                "email": "contact.location@website.com",
+                "emailLink": "mailto:contact.location@website.com",
+                "phone": "686-324-6838",
+                "phoneLink": "tel:686-324-6838",
+                "mapLinkText": "view location",
+                "mapLink": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723",
+                "showMap": true,
+                "mapLocation": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723"
+              },
+              {
+                "name": "Egpyt Office",
+                "email": "contact.location@website.com",
+                "emailLink": "mailto:contact.location@website.com",
+                "phone": "686-324-6838",
+                "phoneLink": "tel:686-324-6838",
+                "mapLinkText": "view location",
+                "mapLink": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723",
+                "showMap": true,
+                "mapLocation": "https://www.google.com/maps/place/102+Thompson+St,+New+York,+NY+10012,+USA/@40.7255437,-74.004061,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2598c338f691d:0x6d5f394e7a1962cc!8m2!3d40.7255397!4d-74.0018723"
+              }
+            ],
+            "_review": [
+              "offices.0.name",
+              "offices.0.email",
+              "offices.0.emailLink",
+              "offices.0.phone",
+              "offices.0.phoneLink",
+              "offices.0.mapLink",
+              "offices.1.name",
+              "offices.1.email",
+              "offices.1.emailLink",
+              "offices.1.phone",
+              "offices.1.phoneLink",
+              "offices.1.mapLink",
+              "offices.2.name",
+              "offices.2.email",
+              "offices.2.emailLink",
+              "offices.2.phone",
+              "offices.2.phoneLink",
+              "offices.2.mapLink",
+              "offices.0.mapLocation",
+              "offices.1.mapLocation",
+              "offices.2.mapLocation"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

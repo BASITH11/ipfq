@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* ---------- Design tokens: IPFQ "Standard" style ----------
+   navy  #0B3B52 dark blue      cta   #0B6E9C button blue     brand #22A1DA logo blue
+   light #EEF7FC light blue bg  paper #F6F9FB light grey bg   tile  #DDF0FA light icon tile
+   ink   #1F2A33 body text      grey  #52606B grey text       border #E3ECF1 card borders
+   On dark: soft #C4DCE8 · mist #DCEEF7 · pale #BFE3F4 · line #1D5571
+*/
+@theme {
+  --color-navy: #0b3b52;
+  --color-cta: #0b6e9c;
+  --color-cta-hover: #095a80;
+  --color-brand: #22a1da;
+  --color-brand-hover: #3bb0e3;
+  --color-light: #eef7fc;
+  --color-paper: #f6f9fb;
+  --color-tile: #ddf0fa;
+  --color-ink: #1f2a33;
+  --color-grey: #52606b;
+  --color-border: #e3ecf1;
+  --color-edge: #d6e8f2;
+  --color-soft: #c4dce8;
+  --color-mist: #dceef7;
+  --color-pale: #bfe3f4;
+  --color-line: #1d5571;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 18px;
+}
+
+/* Height of the fixed header; jumps to #sections stop below it. */
+:root { --header-h: 76px; }
+@media (min-width: 1024px) { :root { --header-h: 88px; } }
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+  body { @apply bg-white font-sans text-ink antialiased; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
+
+/* Logo on dark backgrounds: the logo's dark lettering (#424541) is shown in white.
+   Only the on-screen colour changes; the logo file itself is untouched. */
+.logo-on-dark [fill="#424541" i] { fill: #fff; }
+
+/* One-colour icons drawn in a chosen colour (set with --tint). Shapes that are
+   transparent ("none") stay transparent. The icon files themselves are untouched. */
+.svg-tint [fill]:not([fill="none"]):not(clipPath *) { fill: var(--tint); }
+.svg-tint [stroke]:not([stroke="none"]) { stroke: var(--tint); }
